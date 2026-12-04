@@ -1,7 +1,7 @@
 url: https://api.prixe.io/api/nasdaq/snapshot?tickers=AAPL,MSFT&category=US_STOCK
 status: up
 code: 200
-responseTime: 216
-lastUpdated: 2026-12-04T16:43:47.084Z
+responseTime: 201
+lastUpdated: 2026-12-04T23:41:15.215Z
 startTime: 2026-06-02T00:25:36.340Z
 generator: Upptime <https://github.com/upptime/upptime>
