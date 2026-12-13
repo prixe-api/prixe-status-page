@@ -1,7 +1,7 @@
 url: https://api.prixe.io/api/splits
-status: degraded
-code: 503
-responseTime: 29059
-lastUpdated: 2026-12-13T12:35:01.607Z
+status: up
+code: 200
+responseTime: 622
+lastUpdated: 2026-12-13T16:47:21.790Z
 startTime: 2026-06-02T00:25:07.586Z
 generator: Upptime <https://github.com/upptime/upptime>
