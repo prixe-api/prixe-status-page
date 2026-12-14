@@ -4,7 +4,7 @@
     "url": "https://ws.prixe.io/ws",
     "icon": "https://prixe.io/static/images/prixe.png",
     "slug": "web-socket-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -12,7 +12,7 @@
     "uptimeYear": "99.66%",
     "time": 421,
     "timeDay": 98,
-    "timeWeek": 163,
+    "timeWeek": 153,
     "timeMonth": 171,
     "timeYear": 421,
     "dailyMinutesDown": {
@@ -38,7 +38,7 @@
     "time": 635,
     "timeDay": 309,
     "timeWeek": 293,
-    "timeMonth": 366,
+    "timeMonth": 365,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2026-02-02": 32,
@@ -96,7 +96,7 @@
     "time": 295,
     "timeDay": 132,
     "timeWeek": 157,
-    "timeMonth": 220,
+    "timeMonth": 219,
     "timeYear": 295,
     "dailyMinutesDown": {
       "2026-02-10": 57,
@@ -139,15 +139,15 @@
     "icon": "https://prixe.io/static/images/prixe.png",
     "slug": "historical-price-api",
     "status": "up",
-    "uptime": "97.29%",
+    "uptime": "97.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.29%",
+    "uptimeYear": "97.30%",
     "time": 307,
     "timeDay": 164,
     "timeWeek": 191,
-    "timeMonth": 245,
+    "timeMonth": 244,
     "timeYear": 307,
     "dailyMinutesDown": {
       "2026-02-10": 57,
@@ -199,7 +199,7 @@
     "time": 702,
     "timeDay": 10041,
     "timeWeek": 2731,
-    "timeMonth": 947,
+    "timeMonth": 952,
     "timeYear": 702,
     "dailyMinutesDown": {
       "2026-06-03": 410,
@@ -225,7 +225,7 @@
     "time": 355,
     "timeDay": 259,
     "timeWeek": 300,
-    "timeMonth": 347,
+    "timeMonth": 346,
     "timeYear": 355,
     "dailyMinutesDown": {
       "2026-02-07": 390,
@@ -273,7 +273,7 @@
     "time": 674,
     "timeDay": 1178,
     "timeWeek": 1132,
-    "timeMonth": 1395,
+    "timeMonth": 1393,
     "timeYear": 674,
     "dailyMinutesDown": {
       "2026-02-12": 66,
@@ -314,7 +314,7 @@
     "time": 459,
     "timeDay": 516,
     "timeWeek": 503,
-    "timeMonth": 543,
+    "timeMonth": 538,
     "timeYear": 459,
     "dailyMinutesDown": {
       "2026-02-11": 30,
@@ -356,7 +356,7 @@
     "time": 333,
     "timeDay": 209,
     "timeWeek": 248,
-    "timeMonth": 331,
+    "timeMonth": 329,
     "timeYear": 333,
     "dailyMinutesDown": {
       "2026-02-10": 57,
@@ -397,7 +397,7 @@
     "time": 216,
     "timeDay": 203,
     "timeWeek": 206,
-    "timeMonth": 221,
+    "timeMonth": 216,
     "timeYear": 216,
     "dailyMinutesDown": {
       "2026-02-10": 57,
@@ -438,7 +438,7 @@
     "time": 272,
     "timeDay": 150,
     "timeWeek": 197,
-    "timeMonth": 376,
+    "timeMonth": 377,
     "timeYear": 272,
     "dailyMinutesDown": {
       "2026-06-03": 405,
@@ -461,7 +461,7 @@
     "time": 190,
     "timeDay": 88,
     "timeWeek": 134,
-    "timeMonth": 172,
+    "timeMonth": 170,
     "timeYear": 190,
     "dailyMinutesDown": {
       "2026-06-03": 404,
@@ -505,7 +505,7 @@
     "time": 7916,
     "timeDay": 7011,
     "timeWeek": 7125,
-    "timeMonth": 7210,
+    "timeMonth": 7207,
     "timeYear": 7916,
     "dailyMinutesDown": {
       "2026-05-06": 29,
@@ -530,7 +530,7 @@
     "time": 247,
     "timeDay": 96,
     "timeWeek": 150,
-    "timeMonth": 211,
+    "timeMonth": 210,
     "timeYear": 247,
     "dailyMinutesDown": {
       "2026-06-03": 402,
@@ -553,7 +553,7 @@
     "time": 260,
     "timeDay": 94,
     "timeWeek": 128,
-    "timeMonth": 169,
+    "timeMonth": 168,
     "timeYear": 260,
     "dailyMinutesDown": {
       "2026-06-03": 402,
@@ -571,11 +571,11 @@
     "icon": "https://prixe.io/static/images/prixe.png",
     "slug": "nasdaq-quotes-api",
     "status": "up",
-    "uptime": "99.40%",
+    "uptime": "99.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.40%",
+    "uptimeYear": "99.41%",
     "time": 275,
     "timeDay": 119,
     "timeWeek": 162,
@@ -602,7 +602,7 @@
     "time": 266,
     "timeDay": 93,
     "timeWeek": 146,
-    "timeMonth": 177,
+    "timeMonth": 176,
     "timeYear": 266,
     "dailyMinutesDown": {
       "2026-06-03": 400,
@@ -625,7 +625,7 @@
     "time": 252,
     "timeDay": 104,
     "timeWeek": 125,
-    "timeMonth": 171,
+    "timeMonth": 170,
     "timeYear": 252,
     "dailyMinutesDown": {
       "2026-06-03": 399,
@@ -640,15 +640,15 @@
     "icon": "https://prixe.io/static/images/prixe.png",
     "slug": "nasdaq-batch-bars-api",
     "status": "up",
-    "uptime": "99.42%",
+    "uptime": "99.43%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.42%",
+    "uptimeYear": "99.43%",
     "time": 270,
     "timeDay": 97,
     "timeWeek": 123,
-    "timeMonth": 170,
+    "timeMonth": 169,
     "timeYear": 270,
     "dailyMinutesDown": {
       "2026-06-03": 399,
@@ -671,7 +671,7 @@
     "time": 243,
     "timeDay": 132,
     "timeWeek": 134,
-    "timeMonth": 171,
+    "timeMonth": 169,
     "timeYear": 243,
     "dailyMinutesDown": {
       "2026-06-03": 398,
@@ -693,7 +693,7 @@
     "time": 281,
     "timeDay": 138,
     "timeWeek": 165,
-    "timeMonth": 215,
+    "timeMonth": 214,
     "timeYear": 281,
     "dailyMinutesDown": {
       "2026-06-03": 397,
@@ -715,7 +715,7 @@
     "time": 247,
     "timeDay": 113,
     "timeWeek": 192,
-    "timeMonth": 161,
+    "timeMonth": 160,
     "timeYear": 247,
     "dailyMinutesDown": {
       "2026-06-03": 377,
@@ -737,7 +737,7 @@
     "time": 211,
     "timeDay": 84,
     "timeWeek": 115,
-    "timeMonth": 153,
+    "timeMonth": 151,
     "timeYear": 211,
     "dailyMinutesDown": {
       "2026-06-03": 377,
@@ -759,7 +759,7 @@
     "time": 208,
     "timeDay": 87,
     "timeWeek": 115,
-    "timeMonth": 149,
+    "timeMonth": 147,
     "timeYear": 208,
     "dailyMinutesDown": {
       "2026-06-03": 376,
@@ -782,7 +782,7 @@
     "time": 207,
     "timeDay": 80,
     "timeWeek": 117,
-    "timeMonth": 150,
+    "timeMonth": 149,
     "timeYear": 207,
     "dailyMinutesDown": {
       "2026-06-03": 375,
@@ -804,7 +804,7 @@
     "time": 226,
     "timeDay": 114,
     "timeWeek": 120,
-    "timeMonth": 159,
+    "timeMonth": 158,
     "timeYear": 226,
     "dailyMinutesDown": {
       "2026-06-03": 374,
@@ -826,7 +826,7 @@
     "time": 208,
     "timeDay": 82,
     "timeWeek": 127,
-    "timeMonth": 148,
+    "timeMonth": 147,
     "timeYear": 208,
     "dailyMinutesDown": {
       "2026-06-03": 374,
@@ -849,7 +849,7 @@
     "time": 214,
     "timeDay": 96,
     "timeWeek": 115,
-    "timeMonth": 145,
+    "timeMonth": 144,
     "timeYear": 214,
     "dailyMinutesDown": {
       "2026-06-03": 373,
@@ -871,7 +871,7 @@
     "time": 204,
     "timeDay": 117,
     "timeWeek": 118,
-    "timeMonth": 151,
+    "timeMonth": 150,
     "timeYear": 204,
     "dailyMinutesDown": {
       "2026-06-03": 372,
@@ -893,7 +893,7 @@
     "time": 205,
     "timeDay": 84,
     "timeWeek": 111,
-    "timeMonth": 150,
+    "timeMonth": 149,
     "timeYear": 205,
     "dailyMinutesDown": {
       "2026-06-03": 372,
@@ -915,7 +915,7 @@
     "time": 212,
     "timeDay": 85,
     "timeWeek": 209,
-    "timeMonth": 160,
+    "timeMonth": 159,
     "timeYear": 212,
     "dailyMinutesDown": {
       "2026-06-03": 371,
@@ -937,7 +937,7 @@
     "time": 220,
     "timeDay": 96,
     "timeWeek": 134,
-    "timeMonth": 193,
+    "timeMonth": 192,
     "timeYear": 220,
     "dailyMinutesDown": {
       "2026-06-03": 370,
@@ -959,7 +959,7 @@
     "time": 306,
     "timeDay": 139,
     "timeWeek": 183,
-    "timeMonth": 236,
+    "timeMonth": 235,
     "timeYear": 306,
     "dailyMinutesDown": {
       "2026-06-03": 369,
@@ -981,7 +981,7 @@
     "time": 249,
     "timeDay": 157,
     "timeWeek": 393,
-    "timeMonth": 259,
+    "timeMonth": 258,
     "timeYear": 249,
     "dailyMinutesDown": {
       "2026-06-03": 369,
@@ -1005,7 +1005,7 @@
     "time": 268,
     "timeDay": 8792,
     "timeWeek": 4066,
-    "timeMonth": 849,
+    "timeMonth": 856,
     "timeYear": 268,
     "dailyMinutesDown": {
       "2026-06-03": 368,
@@ -1028,7 +1028,7 @@
     "time": 285,
     "timeDay": 9249,
     "timeWeek": 3332,
-    "timeMonth": 716,
+    "timeMonth": 721,
     "timeYear": 285,
     "dailyMinutesDown": {
       "2026-06-03": 367,
@@ -1074,9 +1074,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 285,
-    "timeDay": 331,
-    "timeWeek": 299,
-    "timeMonth": 314,
+    "timeDay": 386,
+    "timeWeek": 302,
+    "timeMonth": 315,
     "timeYear": 285,
     "dailyMinutesDown": {
       "2026-06-14": 12,
@@ -1095,8 +1095,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.85%",
     "time": 237,
-    "timeDay": 145,
-    "timeWeek": 143,
+    "timeDay": 191,
+    "timeWeek": 144,
     "timeMonth": 169,
     "timeYear": 237,
     "dailyMinutesDown": {
@@ -1115,9 +1115,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 262,
-    "timeDay": 157,
-    "timeWeek": 162,
-    "timeMonth": 193,
+    "timeDay": 221,
+    "timeWeek": 164,
+    "timeMonth": 194,
     "timeYear": 262,
     "dailyMinutesDown": {
       "2026-06-13": 65
