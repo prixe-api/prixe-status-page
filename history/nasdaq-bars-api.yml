@@ -1,7 +1,7 @@
 url: https://api.prixe.io/api/nasdaq/bars?ticker=AAPL&category=US_STOCK&timespan=D&count=10
 status: up
 code: 200
-responseTime: 211
-lastUpdated: 2026-12-26T16:05:57.519Z
+responseTime: 71
+lastUpdated: 2026-12-26T20:41:10.852Z
 startTime: 2026-06-02T00:25:38.600Z
 generator: Upptime <https://github.com/upptime/upptime>
