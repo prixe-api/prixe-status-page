@@ -1,7 +1,7 @@
 url: https://api.prixe.io/api/forms?ticker=AAPL
-status: up
-code: 200
-responseTime: 800
-lastUpdated: 2026-12-29T00:34:09.803Z
+status: degraded
+code: 503
+responseTime: 29221
+lastUpdated: 2026-12-29T02:42:21.185Z
 startTime: 2026-01-31T18:35:47.830Z
 generator: Upptime <https://github.com/upptime/upptime>
