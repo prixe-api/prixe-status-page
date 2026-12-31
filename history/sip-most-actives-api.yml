@@ -1,7 +1,7 @@
 url: https://api.prixe.io/api/sip/most_actives?by=volume&top=10
 status: up
 code: 200
-responseTime: 302
-lastUpdated: 2026-12-31T16:07:23.062Z
+responseTime: 107
+lastUpdated: 2026-12-31T22:31:14.658Z
 startTime: 2026-06-03T03:19:45.991Z
 generator: Upptime <https://github.com/upptime/upptime>
